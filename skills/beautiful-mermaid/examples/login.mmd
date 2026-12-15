@@ -1,0 +1,8 @@
+flowchart LR
+    submit["提交登录信息"] --> verify{"凭据有效？"}:::blue
+    verify -.->|否| retry["提示重新输入"]:::orange
+    verify -->|是| mfa{"需要二次验证？"}
+    mfa -->|是| otp["验证动态码"]:::blue
+    mfa -->|否| ok["登录成功"]:::green
+    otp -->|通过| ok
+    otp -.->|失败| fail["验证失败"]:::orange

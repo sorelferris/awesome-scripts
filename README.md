@@ -1,6 +1,16 @@
 # awesome-scripts
 Some useful scripts.
 
+## Beautiful Mermaid for Codex
+
+简单流程使用原生 Mermaid，复杂图在本机生成高清 PNG、SVG 和可编辑源码。准备好 Node.js 和 npm 后，把下面这段话发给 Codex。
+
+```text
+$skill-installer 请从 https://github.com/sorelferris/awesome-scripts/tree/main/skills/beautiful-mermaid 安装技能，然后在安装后的技能目录执行 node install.mjs --with-rules，确认渲染测试通过。
+```
+
+去掉 `--with-rules` 可只安装技能和依赖，保留当前绘图偏好。[预览效果与安装说明](skills/beautiful-mermaid/README.md)
+
 ## grid-term
 
 一条命令打开并排列一组独立终端。支持 GNOME Terminal（X11）和 macOS Terminal.app。默认四宫格，每个窗口可以单独设置命令和目录，重复运行只补开缺失窗口。
