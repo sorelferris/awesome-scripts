@@ -1,6 +1,20 @@
 # awesome-scripts
 Some useful scripts.
 
+## grid-term
+
+一条命令打开并排列一组独立终端。支持 GNOME Terminal（X11）和 macOS Terminal.app。默认四宫格，每个窗口可以单独设置命令和目录，重复运行只补开缺失窗口。
+
+```bash
+pip install grid-term
+grid-term --config
+grid-term
+```
+
+在仓库根目录也可以运行 `pip install ./grid-term` 安装本地版本。
+
+[使用说明](grid-term/README.md) · [监控四宫格示例](grid-term/examples/monitor.json) · [发布流程](grid-term/RELEASING.md)
+
 ## wow-kit
 
 在仓库根目录运行下面的命令。需要 Bash 和 Python 3.8 或更新版本。

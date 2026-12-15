@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "grid-term"
+dynamic = ["version"]
+description = "Open and tile a saved set of terminal windows with optional commands on GNOME X11 and macOS."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "python-xlib>=0.33; sys_platform == 'linux'",
+]
+keywords = ["terminal", "grid", "gnome-terminal", "macos", "x11"]
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: MacOS :: MacOS X",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Terminals",
+]
+
+[project.urls]
+Repository = "https://github.com/sorelferris/awesome-scripts/tree/main/grid-term"
+Issues = "https://github.com/sorelferris/awesome-scripts/issues"
+
+[project.scripts]
+grid-term = "grid_term.cli:main"
+
+[tool.hatch.version]
+path = "src/grid_term/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grid_term"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src/grid_term", "/tests", "/examples", "/README.md", "/pyproject.toml"]
+
+[tool.ruff]
+line-length = 98

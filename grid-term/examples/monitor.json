@@ -1,0 +1,9 @@
+{
+  "columns": 2,
+  "windows": [
+    {"command": "abtop"},
+    {"command": "btop"},
+    {},
+    {}
+  ]
+}
